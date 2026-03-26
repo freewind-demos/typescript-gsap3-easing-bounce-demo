@@ -17,14 +17,11 @@
 # 安装依赖
 npm install
 
-# 编译 TypeScript
-npm run build
-
-# 启动服务
-npm start
+# 启动开发服务器
+npm run dev
 ```
 
-然后打开 http://localhost:8080 查看演示。
+然后打开 http://localhost:3000 查看演示。
 
 ## 概念讲解
 

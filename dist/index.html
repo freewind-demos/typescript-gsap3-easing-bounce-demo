@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GSAP 3 缓动函数演示</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      padding: 20px;
+      min-height: 100vh;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #00d9ff;
+    }
+    .section {
+      margin-bottom: 40px;
+    }
+    .section h2 {
+      margin-bottom: 15px;
+      color: #ff6b6b;
+      border-bottom: 1px solid #333;
+      padding-bottom: 8px;
+    }
+    .container {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .box-wrapper {
+      flex: 1;
+      min-width: 200px;
+      background: #16213e;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .box-wrapper p {
+      margin-bottom: 10px;
+      font-size: 14px;
+      color: #aaa;
+    }
+    .box {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 8px;
+      margin: 0 auto;
+    }
+    button {
+      display: block;
+      margin: 20px auto 0;
+      padding: 10px 24px;
+      background: #00d9ff;
+      border: none;
+      border-radius: 6px;
+      color: #1a1a2e;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    button:hover {
+      transform: scale(1.05);
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-4D4q5CxB.js"></script>
+</head>
+<body>
+  <h1>GSAP 3 缓动函数演示</h1>
+
+  <div class="section">
+    <h2>Bounce 缓动（弹跳效果）</h2>
+    <div class="container">
+      <div class="box-wrapper">
+        <p>back.out(1.7)</p>
+        <div class="box" id="bounce1"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>elastic.out(1)</p>
+        <div class="box" id="bounce2"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>bounce.out</p>
+        <div class="box" id="bounce3"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Back 缓动（退拉效果）</h2>
+    <div class="container">
+      <div class="box-wrapper">
+        <p>back.out(1.7)</p>
+        <div class="box" id="back1"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>back.inOut(1.7)</p>
+        <div class="box" id="back2"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>back.in(1.7)</p>
+        <div class="box" id="back3"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Elastic 缓动（弹性效果）</h2>
+    <div class="container">
+      <div class="box-wrapper">
+        <p>elastic.out(1)</p>
+        <div class="box" id="elastic1"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>elastic.inOut(1)</p>
+        <div class="box" id="elastic2"></div>
+      </div>
+      <div class="box-wrapper">
+        <p>elastic.in(1)</p>
+        <div class="box" id="elastic3"></div>
+      </div>
+    </div>
+  </div>
+
+  <button id="playBtn">重新播放动画</button>
+
+</body>
+</html>

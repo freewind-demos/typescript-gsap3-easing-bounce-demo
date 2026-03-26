@@ -1,15 +1,17 @@
 {
   "name": "typescript-gsap3-easing-bounce-demo",
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "build": "tsc",
-    "start": "npx http-server . -p 8080"
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
   },
   "dependencies": {
     "gsap": "^3.12.5"
   },
   "devDependencies": {
     "typescript": "^5.3.3",
-    "http-server": "^14.1.1"
+    "vite": "^5.4.0"
   }
 }
